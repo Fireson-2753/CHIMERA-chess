@@ -1,7 +1,4 @@
 
-<div align="center">
-
-<img src="logo.png" width="280" alt="CHIMERA Logo">
 
 # C H I M E R A
 
